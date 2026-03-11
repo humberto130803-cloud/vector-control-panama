@@ -1,0 +1,55 @@
+{
+  "google": {
+    "name": "Vector Control Panamá",
+    "category": "Empresa de fumigación y control de plagas",
+    "address": "Local N° 290, Ancon Road, Panamá",
+    "phone": "212-2903",
+    "website": "",
+    "hours": {
+      "martes": "Abierto las 24 horas"
+    },
+    "rating": "4.9",
+    "review_count": "",
+    "reviews": [
+      {
+        "name": "Yasmin Turcios\nLocal Guide · 318 opiniones · 314 fotos",
+        "stars": "5",
+        "text": "Excelente servicio"
+      },
+      {
+        "name": "Yasmin Turcios\nLocal Guide · 318 opiniones · 314 fotos",
+        "stars": "5",
+        "text": "Excelente servicio"
+      },
+      {
+        "name": "Ramón Lima\nLocal Guide · 124 opiniones · 35 fotos",
+        "stars": "1",
+        "text": "Me pusieron una cita para una semana después que los llamé aunque les dije que era urgente. El día anterior les escribo para saber a qué hora iban a ir exactamente y me responden que la cita no se va a dar porque no tienen personal.…"
+      },
+      {
+        "name": "Ramón Lima\nLocal Guide · 124 opiniones · 35 fotos",
+        "stars": "1",
+        "text": "Me pusieron una cita para una semana después que los llamé aunque les dije que era urgente. El día anterior les escribo para saber a qué hora iban a ir exactamente y me responden que la cita no se va a dar porque no tienen personal.…"
+      },
+      {
+        "name": "SOUTH EAST ASTRO, INC.\n1 opinión",
+        "stars": "5",
+        "text": "La empresa llegó a la hora acordada. Utilizaron un producto que no dejó olor y van más de 6 meses de efectuado el trabajo y no hay plagas de ninguna clase"
+      },
+      {
+        "name": "SOUTH EAST ASTRO, INC.\n1 opinión",
+        "stars": "5",
+        "text": "La empresa llegó a la hora acordada. Utilizaron un producto que no dejó olor y van más de 6 meses de efectuado el trabajo y no hay plagas de ninguna clase"
+      }
+    ],
+    "photos_downloaded": [
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\maps_photo_1.jpg"
+    ]
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-10T23:32:58.828496"
+}
